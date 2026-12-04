@@ -90,6 +90,6 @@ Seeking an entry-level opportunity as an Data Analyst / Oracle SQL / PL/SQL Deve
 
 GitHub: https://github.com/SadanandaGowda
 
-LinkedIn: linkedin.com/in/sadananda-gowda-1a8125389.
+LinkedIn: https://www.linkedin.com/in/sadananda-gowda-1a8125389
 
 Thank you for visiting my profile!
